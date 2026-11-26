@@ -1,0 +1,68 @@
+Add this "provider" object to every request for moonshotai/kimi-k3.1-pro:
+{
+  "provider": {
+    "zdr": true,
+    "data_collection": "deny",
+    "only": [
+      "akashml/fp4",
+      "amazon-bedrock/us-east-1",
+      "amazon-bedrock/us-east-2",
+      "decart/mxfp4",
+      "deepinfra/bf16",
+      "digitalocean",
+      "doubleword/mxfp4",
+      "fireworks",
+      "fireworks/us",
+      "inference-net/mxfp4",
+      "inference-net/mxfp4/us",
+      "io-net/fp4",
+      "makora",
+      "modal/mxfp4",
+      "morph/fp8",
+      "nebius/fp4",
+      "parasail/fp4",
+      "primalabs/mxfp4",
+      "relace/fp4",
+      "river",
+      "sail-research/fp4",
+      "sail-research/fp4/us",
+      "together",
+      "wafer/mxfp4",
+      "wafer/us"
+    ]
+  }
+}
+
+Status                       Provider               Endpoint
+ZDR                          AkashML                akashml/fp4
+ZDR                          Amazon Bedrock         amazon-bedrock/us-east-2
+ZDR                          Amazon Bedrock         amazon-bedrock/us-east-1
+ZDR                          Decart                 decart/mxfp4
+ZDR                          DeepInfra              deepinfra/bf16
+ZDR                          DigitalOcean           digitalocean
+ZDR                          Doubleword             doubleword/mxfp4
+ZDR                          Fireworks              fireworks
+ZDR                          Fireworks              fireworks/us
+ZDR                          InferenceNet           inference-net/mxfp4
+ZDR                          InferenceNet           inference-net/mxfp4/us
+ZDR                          InferenceNet           inference-net/us/fast
+ZDR                          InferenceNet           inference-net/fast
+ZDR                          Io Net                 io-net/fp4
+ZDR                          Makora                 makora
+ZDR                          Modal                  modal/mxfp4
+ZDR                          Morph                  morph/fp8
+ZDR                          Nebius                 nebius/fp4
+ZDR                          Parasail               parasail/fp4
+ZDR                          PrimaLabs              primalabs/mxfp4
+ZDR                          Relace                 relace/fp4
+ZDR                          River                  river
+ZDR                          Sail Research          sail-research/fp4/us
+ZDR                          Sail Research          sail-research/fp4
+ZDR                          Together               together
+ZDR                          Wafer                  wafer/us
+ZDR                          Wafer                  wafer/mxfp4
+not ZDR                      Alibaba                alibaba
+not ZDR                      Alibaba                alibaba/prime
+not ZDR                      Moonshot AI            moonshotai/mxfp4  (left the ZDR list 19-21 Nov 2026)
+not ZDR                      Moonshot AI            moonshotai/highspeed  (left the ZDR list 19-21 Nov 2026)
+not ZDR                      Pareto Inference       pareto-inference/mxfp4

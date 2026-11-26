@@ -1,0 +1,1127 @@
+{
+ "old": "20261119210428",
+ "new": "20261121211537",
+ "summary": {
+  "old_count": 1053,
+  "new_count": 937,
+  "removed": 142,
+  "providers": [
+   {
+    "provider": "SiliconFlow",
+    "removed": 41,
+    "lost_all": true,
+    "still served, no ZDR": 41,
+    "still served under another slug, no ZDR": 0,
+    "back on the ZDR list (new slug)": 0,
+    "gone (model or endpoint retired)": 0
+   },
+   {
+    "provider": "Novita",
+    "removed": 35,
+    "lost_all": true,
+    "still served, no ZDR": 10,
+    "still served under another slug, no ZDR": 0,
+    "back on the ZDR list (new slug)": 0,
+    "gone (model or endpoint retired)": 25
+   },
+   {
+    "provider": "Z.AI",
+    "removed": 15,
+    "lost_all": true,
+    "still served, no ZDR": 15,
+    "still served under another slug, no ZDR": 0,
+    "back on the ZDR list (new slug)": 0,
+    "gone (model or endpoint retired)": 0
+   },
+   {
+    "provider": "Seed",
+    "removed": 9,
+    "lost_all": true,
+    "still served, no ZDR": 9,
+    "still served under another slug, no ZDR": 0,
+    "back on the ZDR list (new slug)": 0,
+    "gone (model or endpoint retired)": 0
+   },
+   {
+    "provider": "Tencent",
+    "removed": 9,
+    "lost_all": true,
+    "still served, no ZDR": 9,
+    "still served under another slug, no ZDR": 0,
+    "back on the ZDR list (new slug)": 0,
+    "gone (model or endpoint retired)": 0
+   },
+   {
+    "provider": "Cloudflare",
+    "removed": 8,
+    "lost_all": false,
+    "still served, no ZDR": 0,
+    "still served under another slug, no ZDR": 0,
+    "back on the ZDR list (new slug)": 0,
+    "gone (model or endpoint retired)": 8
+   },
+   {
+    "provider": "Fish Audio",
+    "removed": 7,
+    "lost_all": true,
+    "still served, no ZDR": 7,
+    "still served under another slug, no ZDR": 0,
+    "back on the ZDR list (new slug)": 0,
+    "gone (model or endpoint retired)": 0
+   },
+   {
+    "provider": "Moonshot AI",
+    "removed": 6,
+    "lost_all": true,
+    "still served, no ZDR": 6,
+    "still served under another slug, no ZDR": 0,
+    "back on the ZDR list (new slug)": 0,
+    "gone (model or endpoint retired)": 0
+   },
+   {
+    "provider": "Liquid",
+    "removed": 3,
+    "lost_all": false,
+    "still served, no ZDR": 0,
+    "still served under another slug, no ZDR": 0,
+    "back on the ZDR list (new slug)": 2,
+    "gone (model or endpoint retired)": 1
+   },
+   {
+    "provider": "Sail Research",
+    "removed": 3,
+    "lost_all": false,
+    "still served, no ZDR": 0,
+    "still served under another slug, no ZDR": 0,
+    "back on the ZDR list (new slug)": 0,
+    "gone (model or endpoint retired)": 3
+   },
+   {
+    "provider": "StepFun",
+    "removed": 3,
+    "lost_all": true,
+    "still served, no ZDR": 2,
+    "still served under another slug, no ZDR": 0,
+    "back on the ZDR list (new slug)": 0,
+    "gone (model or endpoint retired)": 1
+   },
+   {
+    "provider": "xAI",
+    "removed": 2,
+    "lost_all": false,
+    "still served, no ZDR": 0,
+    "still served under another slug, no ZDR": 0,
+    "back on the ZDR list (new slug)": 0,
+    "gone (model or endpoint retired)": 2
+   },
+   {
+    "provider": "Reka",
+    "removed": 1,
+    "lost_all": false,
+    "still served, no ZDR": 0,
+    "still served under another slug, no ZDR": 0,
+    "back on the ZDR list (new slug)": 0,
+    "gone (model or endpoint retired)": 1
+   }
+  ],
+  "lost_all_providers": [
+   "SiliconFlow",
+   "Novita",
+   "Z.AI",
+   "Seed",
+   "Tencent",
+   "Fish Audio",
+   "Moonshot AI",
+   "StepFun"
+  ],
+  "lost_all_endpoints": 125,
+  "lost_all_still_served": 99,
+  "lost_all_still_served_models": 78
+ },
+ "removed": [
+  {
+   "provider": "Cloudflare",
+   "model": "deepseek/deepseek-v4-flash-0731",
+   "tag": "cloudflare",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Cloudflare",
+   "model": "deepseek/deepseek-v4-pro-0813",
+   "tag": "cloudflare",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Cloudflare",
+   "model": "meta-llama/llama-3.1-8b-instruct",
+   "tag": "cloudflare/fp8",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Cloudflare",
+   "model": "meta-llama/llama-3.2-1b-instruct",
+   "tag": "cloudflare",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Cloudflare",
+   "model": "meta-llama/llama-3.2-3b-instruct",
+   "tag": "cloudflare",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Cloudflare",
+   "model": "moonshotai/kimi-k2.6",
+   "tag": "cloudflare",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Cloudflare",
+   "model": "moonshotai/kimi-k2.7-code",
+   "tag": "cloudflare",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Cloudflare",
+   "model": "z-ai/glm-5.2",
+   "tag": "cloudflare",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Fish Audio",
+   "model": "fish-audio/drama-3",
+   "tag": "fish-audio",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "Fish Audio",
+   "model": "fish-audio/s1",
+   "tag": "fish-audio",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "Fish Audio",
+   "model": "fish-audio/s2-pro",
+   "tag": "fish-audio",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "Fish Audio",
+   "model": "fish-audio/s2.1-pro",
+   "tag": "fish-audio",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "Fish Audio",
+   "model": "fish-audio/s2.1-pro-free:free",
+   "tag": "fish-audio",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "Fish Audio",
+   "model": "fish-audio/transcribe-1",
+   "tag": "fish-audio",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "Fish Audio",
+   "model": "fish-audio/transcribe-1-pro",
+   "tag": "fish-audio",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "Liquid",
+   "model": "liquid/d1",
+   "tag": "liquid",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Liquid",
+   "model": "liquid/lfm-2.5-24b-a2b",
+   "tag": "liquid/fp8",
+   "status": "back on the ZDR list (new slug)"
+  },
+  {
+   "provider": "Liquid",
+   "model": "liquid/lfm-3-1.7b",
+   "tag": "liquid/fp8",
+   "status": "back on the ZDR list (new slug)"
+  },
+  {
+   "provider": "Moonshot AI",
+   "model": "moonshotai/kimi-k2.6",
+   "tag": "moonshotai",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "Moonshot AI",
+   "model": "moonshotai/kimi-k2.7-code",
+   "tag": "moonshotai",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "Moonshot AI",
+   "model": "moonshotai/kimi-k2.7-code",
+   "tag": "moonshotai/highspeed",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "Moonshot AI",
+   "model": "moonshotai/kimi-k3",
+   "tag": "moonshotai",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "Moonshot AI",
+   "model": "moonshotai/kimi-k3.1-pro",
+   "tag": "moonshotai/highspeed",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "Moonshot AI",
+   "model": "moonshotai/kimi-k3.1-pro",
+   "tag": "moonshotai/mxfp4",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "Novita",
+   "model": "deepseek/deepseek-v4-flash-0731",
+   "tag": "novita/fp8",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Novita",
+   "model": "deepseek/deepseek-v4-pro",
+   "tag": "novita/fp8",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Novita",
+   "model": "deepseek/deepseek-v4-pro-0813",
+   "tag": "novita/fp8",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Novita",
+   "model": "deepseek/deepseek-v4.1-flash",
+   "tag": "novita/fp8",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Novita",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "tag": "novita/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "Novita",
+   "model": "google/gemma-4-26b-a4b-it",
+   "tag": "novita/bf16",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "Novita",
+   "model": "google/gemma-4-31b-it",
+   "tag": "novita/bf16",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "Novita",
+   "model": "inclusionai/ling-3.0-flash",
+   "tag": "novita",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Novita",
+   "model": "inclusionai/ling-3.1-flash",
+   "tag": "novita",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Novita",
+   "model": "moonshotai/kimi-k2",
+   "tag": "novita/fp8",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Novita",
+   "model": "moonshotai/kimi-k2-0905",
+   "tag": "novita/fp8",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Novita",
+   "model": "moonshotai/kimi-k2-thinking",
+   "tag": "novita/bf16",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Novita",
+   "model": "moonshotai/kimi-k2.5",
+   "tag": "novita",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Novita",
+   "model": "moonshotai/kimi-k2.6",
+   "tag": "novita",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Novita",
+   "model": "moonshotai/kimi-k2.7-code",
+   "tag": "novita/int4",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Novita",
+   "model": "qwen/qwen3-vl-30b-a3b-instruct",
+   "tag": "novita/bf16",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Novita",
+   "model": "qwen/qwen3.5-122b-a10b",
+   "tag": "novita/bf16",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Novita",
+   "model": "qwen/qwen3.5-27b",
+   "tag": "novita/bf16",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Novita",
+   "model": "qwen/qwen3.5-397b-a17b",
+   "tag": "novita",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Novita",
+   "model": "qwen/qwen3.8-2.4t-a95b",
+   "tag": "novita",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Novita",
+   "model": "qwen/qwen3.8-27b",
+   "tag": "novita",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Novita",
+   "model": "stepfun/step-3.7-flash",
+   "tag": "novita/fp8",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Novita",
+   "model": "tencent/hy3",
+   "tag": "novita",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Novita",
+   "model": "tencent/hy4-preview",
+   "tag": "novita/fp8",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Novita",
+   "model": "z-ai/glm-4.5-air",
+   "tag": "novita/bf16",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Novita",
+   "model": "z-ai/glm-4.5v",
+   "tag": "novita/fp8",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Novita",
+   "model": "z-ai/glm-4.6",
+   "tag": "novita/bf16",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "Novita",
+   "model": "z-ai/glm-4.6v",
+   "tag": "novita/bf16",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Novita",
+   "model": "z-ai/glm-4.7",
+   "tag": "novita/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "Novita",
+   "model": "z-ai/glm-4.7-flash",
+   "tag": "novita/bf16",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Novita",
+   "model": "z-ai/glm-5",
+   "tag": "novita/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "Novita",
+   "model": "z-ai/glm-5.1",
+   "tag": "novita/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "Novita",
+   "model": "z-ai/glm-5.2",
+   "tag": "novita/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "Novita",
+   "model": "z-ai/glm-5.3",
+   "tag": "novita/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "Novita",
+   "model": "z-ai/glm-5.3-flash",
+   "tag": "novita/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "Reka",
+   "model": "deepseek/deepseek-v4-flash-0731",
+   "tag": "reka",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Sail Research",
+   "model": "deepseek/deepseek-v4-pro-0813",
+   "tag": "sail-research/fp4",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Sail Research",
+   "model": "deepseek/deepseek-v4-pro-0813",
+   "tag": "sail-research/us",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Sail Research",
+   "model": "openai/gpt-oss-120b",
+   "tag": "sail-research/fp4",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Seed",
+   "model": "bytedance-seed/seed-2-1-turbo",
+   "tag": "seed/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "Seed",
+   "model": "bytedance-seed/seed-2.0-lite",
+   "tag": "seed/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "Seed",
+   "model": "bytedance-seed/seed-2.0-mini",
+   "tag": "seed/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "Seed",
+   "model": "bytedance-seed/seed-audio-1-0",
+   "tag": "seed",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "Seed",
+   "model": "bytedance-seed/seedream-4.5",
+   "tag": "seed",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "Seed",
+   "model": "bytedance-seed/seedream-5-0-flash",
+   "tag": "seed",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "Seed",
+   "model": "bytedance-seed/seedream-5-0-lite",
+   "tag": "seed",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "Seed",
+   "model": "bytedance-seed/seedream-5-0-pro",
+   "tag": "seed",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "Seed",
+   "model": "bytedance-seed/seedream-5-5",
+   "tag": "seed",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "SiliconFlow",
+   "model": "deepseek/deepseek-chat-v3-0324",
+   "tag": "siliconflow/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "SiliconFlow",
+   "model": "deepseek/deepseek-chat-v3.1",
+   "tag": "siliconflow/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "SiliconFlow",
+   "model": "deepseek/deepseek-r1-0528",
+   "tag": "siliconflow/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "SiliconFlow",
+   "model": "deepseek/deepseek-v3.1-terminus",
+   "tag": "siliconflow/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "SiliconFlow",
+   "model": "deepseek/deepseek-v3.2",
+   "tag": "siliconflow/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "SiliconFlow",
+   "model": "deepseek/deepseek-v3.2-exp",
+   "tag": "siliconflow/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "SiliconFlow",
+   "model": "deepseek/deepseek-v4-flash",
+   "tag": "siliconflow/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "SiliconFlow",
+   "model": "deepseek/deepseek-v4-flash-0731",
+   "tag": "siliconflow/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "SiliconFlow",
+   "model": "deepseek/deepseek-v4-flash-vision-exp",
+   "tag": "siliconflow/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "SiliconFlow",
+   "model": "deepseek/deepseek-v4-pro",
+   "tag": "siliconflow/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "SiliconFlow",
+   "model": "deepseek/deepseek-v4-pro-0813",
+   "tag": "siliconflow/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "SiliconFlow",
+   "model": "deepseek/deepseek-v4.1-flash",
+   "tag": "siliconflow/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "SiliconFlow",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "tag": "siliconflow/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "SiliconFlow",
+   "model": "google/gemma-4-26b-a4b-it",
+   "tag": "siliconflow/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "SiliconFlow",
+   "model": "google/gemma-4-31b-it",
+   "tag": "siliconflow/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "SiliconFlow",
+   "model": "jaredpalmer/kev-4b",
+   "tag": "siliconflow/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "SiliconFlow",
+   "model": "moonshotai/kimi-k2.5",
+   "tag": "siliconflow/int4",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "SiliconFlow",
+   "model": "moonshotai/kimi-k2.6",
+   "tag": "siliconflow/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "SiliconFlow",
+   "model": "moonshotai/kimi-k2.7-code",
+   "tag": "siliconflow/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "SiliconFlow",
+   "model": "openai/gpt-oss-120b",
+   "tag": "siliconflow/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "SiliconFlow",
+   "model": "openai/gpt-oss-20b",
+   "tag": "siliconflow/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "SiliconFlow",
+   "model": "qwen/qwen3-30b-a3b-instruct-2507",
+   "tag": "siliconflow/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "SiliconFlow",
+   "model": "qwen/qwen3-32b",
+   "tag": "siliconflow/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "SiliconFlow",
+   "model": "qwen/qwen3-coder-30b-a3b-instruct",
+   "tag": "siliconflow/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "SiliconFlow",
+   "model": "qwen/qwen3-embedding-8b",
+   "tag": "siliconflow/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "SiliconFlow",
+   "model": "qwen/qwen3-vl-30b-a3b-instruct",
+   "tag": "siliconflow/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "SiliconFlow",
+   "model": "qwen/qwen3.5-122b-a10b",
+   "tag": "siliconflow/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "SiliconFlow",
+   "model": "qwen/qwen3.5-27b",
+   "tag": "siliconflow/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "SiliconFlow",
+   "model": "qwen/qwen3.5-35b-a3b",
+   "tag": "siliconflow/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "SiliconFlow",
+   "model": "qwen/qwen3.5-9b",
+   "tag": "siliconflow/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "SiliconFlow",
+   "model": "qwen/qwen3.6-27b",
+   "tag": "siliconflow/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "SiliconFlow",
+   "model": "qwen/qwen3.6-35b-a3b",
+   "tag": "siliconflow/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "SiliconFlow",
+   "model": "qwen/qwen3.8-2.4t-a95b",
+   "tag": "siliconflow/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "SiliconFlow",
+   "model": "qwen/qwen3.8-27b",
+   "tag": "siliconflow/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "SiliconFlow",
+   "model": "tencent/hy4-preview",
+   "tag": "siliconflow/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "SiliconFlow",
+   "model": "z-ai/glm-4.5-air",
+   "tag": "siliconflow/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "SiliconFlow",
+   "model": "z-ai/glm-5",
+   "tag": "siliconflow/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "SiliconFlow",
+   "model": "z-ai/glm-5.1",
+   "tag": "siliconflow/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "SiliconFlow",
+   "model": "z-ai/glm-5.2",
+   "tag": "siliconflow/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "SiliconFlow",
+   "model": "z-ai/glm-5.3",
+   "tag": "siliconflow/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "SiliconFlow",
+   "model": "z-ai/glm-5.3-flash",
+   "tag": "siliconflow/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "StepFun",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "tag": "stepfun/fp8",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "StepFun",
+   "model": "stepfun/step-3.7-flash",
+   "tag": "stepfun/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "StepFun",
+   "model": "stepfun/step-5-preview",
+   "tag": "stepfun/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "Tencent",
+   "model": "tencent/hy-image-v3.5-preview",
+   "tag": "tencent",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "Tencent",
+   "model": "tencent/hy-mt2-1.8b",
+   "tag": "tencent/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "Tencent",
+   "model": "tencent/hy-mt2-30b-a3b",
+   "tag": "tencent/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "Tencent",
+   "model": "tencent/hy-mt2-7b",
+   "tag": "tencent/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "Tencent",
+   "model": "tencent/hy-world-2.1-panorama",
+   "tag": "tencent",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "Tencent",
+   "model": "tencent/hy3",
+   "tag": "tencent/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "Tencent",
+   "model": "tencent/hy4",
+   "tag": "tencent/fp4",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "Tencent",
+   "model": "tencent/hy4-flash",
+   "tag": "tencent/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "Tencent",
+   "model": "tencent/hy4-preview",
+   "tag": "tencent/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "Z.AI",
+   "model": "z-ai/glm-4.5",
+   "tag": "z-ai/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "Z.AI",
+   "model": "z-ai/glm-4.5-air",
+   "tag": "z-ai/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "Z.AI",
+   "model": "z-ai/glm-4.5v",
+   "tag": "z-ai/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "Z.AI",
+   "model": "z-ai/glm-4.6",
+   "tag": "z-ai/fp4",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "Z.AI",
+   "model": "z-ai/glm-4.6v",
+   "tag": "z-ai/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "Z.AI",
+   "model": "z-ai/glm-4.7",
+   "tag": "z-ai/fp4",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "Z.AI",
+   "model": "z-ai/glm-5",
+   "tag": "z-ai/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "Z.AI",
+   "model": "z-ai/glm-5-turbo",
+   "tag": "z-ai",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "Z.AI",
+   "model": "z-ai/glm-5.1",
+   "tag": "z-ai/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "Z.AI",
+   "model": "z-ai/glm-5.2",
+   "tag": "z-ai/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "Z.AI",
+   "model": "z-ai/glm-5.3",
+   "tag": "z-ai/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "Z.AI",
+   "model": "z-ai/glm-5.3-flash",
+   "tag": "z-ai/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "Z.AI",
+   "model": "z-ai/glm-5.3-flashx",
+   "tag": "z-ai/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "Z.AI",
+   "model": "z-ai/glm-5.3-flashx-legal",
+   "tag": "z-ai/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "Z.AI",
+   "model": "z-ai/glm-5v-turbo",
+   "tag": "z-ai/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "xAI",
+   "model": "x-ai/grok-build-0.1",
+   "tag": "xai/zdr",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "xAI",
+   "model": "x-ai/grok-build-0.1",
+   "tag": "xai/zdr/priority",
+   "status": "gone (model or endpoint retired)"
+  }
+ ],
+ "added": [
+  [
+   "Amazon Bedrock",
+   "meta-llama/llama-3.1-8b-instruct",
+   "amazon-bedrock/us-east-1"
+  ],
+  [
+   "Amazon Bedrock",
+   "meta-llama/llama-3.3-70b-instruct",
+   "amazon-bedrock/us-east-1"
+  ],
+  [
+   "Amazon Bedrock",
+   "mistralai/pixtral-large-2502",
+   "amazon-bedrock"
+  ],
+  [
+   "Amazon Bedrock",
+   "openai/gpt-oss-safeguard-20b",
+   "amazon-bedrock/us-east-2"
+  ],
+  [
+   "BaseTen",
+   "baseten/bison-1",
+   "baseten"
+  ],
+  [
+   "BaseTen",
+   "baseten/groundhog-1",
+   "baseten"
+  ],
+  [
+   "CoreWeave",
+   "nvidia/nemotron-3-ultra-550b-a55b",
+   "coreweave/bf16"
+  ],
+  [
+   "DeepInfra",
+   "radixark/daisyrose-27b",
+   "deepinfra/bf16"
+  ],
+  [
+   "Fireworks",
+   "nvidia/nemotron-3-ultra-550b-a55b",
+   "fireworks"
+  ],
+  [
+   "Fireworks",
+   "openai/gpt-oss-120b",
+   "fireworks"
+  ],
+  [
+   "Fireworks",
+   "qwen/qwen3.8-2.4t-a95b",
+   "fireworks"
+  ],
+  [
+   "Google",
+   "google/gemini-2.5-flash-tts",
+   "google-vertex/global"
+  ],
+  [
+   "Google",
+   "google/gemini-2.5-pro-tts",
+   "google-vertex/global"
+  ],
+  [
+   "Io Net",
+   "thinkingmachines/inkling-2-mini",
+   "io-net/nvfp4"
+  ],
+  [
+   "Liquid",
+   "liquid/lfm-2.5-24b-a2b",
+   "liquid"
+  ],
+  [
+   "Liquid",
+   "liquid/lfm-3-1.7b",
+   "liquid"
+  ],
+  [
+   "Perplexity",
+   "perplexity/pplx-embed-v2-context-0.6b",
+   "perplexity/int8"
+  ],
+  [
+   "Perplexity",
+   "perplexity/pplx-embed-v2-context-9b",
+   "perplexity/int8"
+  ],
+  [
+   "PrimeIntellect",
+   "thinkingmachines/inkling-2-mini",
+   "primeintellect/fp4"
+  ],
+  [
+   "Reka",
+   "deepseek/deepseek-v4.1-flash-1017",
+   "reka"
+  ],
+  [
+   "River",
+   "z-ai/glm-5.3",
+   "river"
+  ],
+  [
+   "Sail Research",
+   "deepseek/deepseek-v4.1-flash-1017",
+   "sail-research/fp4"
+  ],
+  [
+   "Sail Research",
+   "deepseek/deepseek-v4.1-flash-1017",
+   "sail-research/fp4/us"
+  ],
+  [
+   "Tenstorrent",
+   "xiaomi/mimo-v2.6-flash",
+   "tenstorrent/fp8"
+  ],
+  [
+   "Together",
+   "qwen/qwen3-tts-1.7b",
+   "together"
+  ],
+  [
+   "Together",
+   "tencent/hy4",
+   "together"
+  ]
+ ]
+}

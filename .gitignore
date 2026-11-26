@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+# your own bait and hits: keep them out of git
+tripwire-ledger.json
+tripwire-hits.jsonl

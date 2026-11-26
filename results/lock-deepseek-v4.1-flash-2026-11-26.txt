@@ -1,0 +1,78 @@
+Add this "provider" object to every request for deepseek/deepseek-v4.1-flash:
+{
+  "provider": {
+    "zdr": true,
+    "data_collection": "deny",
+    "only": [
+      "baseten",
+      "baseten/us",
+      "cloudflare",
+      "cohere/fp8",
+      "coreweave/fp8",
+      "crusoe/fp8",
+      "deepinfra/fp8",
+      "digitalocean",
+      "featherless/fp8",
+      "fireworks",
+      "fireworks/spot",
+      "fireworks/us",
+      "inference-net/fp8",
+      "inference-net/us",
+      "ionstream",
+      "makora/fp8",
+      "mancer/fp8",
+      "modal",
+      "nebius/fp8",
+      "open-inference/fp4",
+      "parasail/fp8",
+      "reka",
+      "relace/fp4",
+      "river",
+      "together",
+      "together/us",
+      "venice/fp8",
+      "wafer/mxfp4",
+      "wafer/us"
+    ]
+  }
+}
+
+Status                       Provider               Endpoint
+ZDR                          BaseTen                baseten/us
+ZDR                          BaseTen                baseten
+ZDR                          Cloudflare             cloudflare
+ZDR                          Cohere                 cohere/fp8
+ZDR                          CoreWeave              coreweave/fp8
+ZDR                          Crusoe                 crusoe/fp8
+ZDR                          DeepInfra              deepinfra/fp8/flex
+ZDR                          DeepInfra              deepinfra/fp8
+ZDR                          DeepInfra              deepinfra/fp8/priority
+ZDR                          DigitalOcean           digitalocean
+ZDR                          Featherless            featherless/fp8
+ZDR                          Fireworks              fireworks/spot
+ZDR                          Fireworks              fireworks
+ZDR                          Fireworks              fireworks/us
+ZDR                          InferenceNet           inference-net/us
+ZDR                          InferenceNet           inference-net/fp8
+ZDR                          Ionstream              ionstream
+ZDR                          Makora                 makora/fp8
+ZDR                          Mancer 2               mancer/fp8
+ZDR                          Modal                  modal
+ZDR                          Nebius                 nebius/fp8
+ZDR                          OpenInference          open-inference/fp4
+ZDR                          Parasail               parasail/fp8
+ZDR                          Parasail               parasail/fast
+ZDR                          Reka                   reka
+ZDR                          Relace                 relace/fp4
+ZDR                          River                  river
+ZDR                          Together               together
+ZDR                          Together               together/us
+ZDR                          Venice                 venice/fp8
+ZDR                          Venice                 venice/ultrafast
+ZDR                          Wafer                  wafer/us
+ZDR                          Wafer                  wafer/mxfp4
+ZDR with Safety Retention    Google                 google-vertex/global
+not ZDR                      Alibaba                alibaba
+not ZDR                      Baidu                  baidu/fp8
+not ZDR                      SiliconFlow            siliconflow/fp8  (left the ZDR list 19-21 Nov 2026)
+not ZDR                      StreamLake             streamlake/fp8

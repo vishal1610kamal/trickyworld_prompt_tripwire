@@ -1,0 +1,765 @@
+{
+ "source": "OpenRouter's /api/v1/endpoints/zdr, Internet Archive copies 20261119210428 and 20261121211537; status checked against OpenRouter's public models API on 2026-11-26 08:35 UTC",
+ "providers": [
+  "SiliconFlow",
+  "Novita",
+  "Z.AI",
+  "Seed",
+  "Tencent",
+  "Fish Audio",
+  "Moonshot AI",
+  "StepFun"
+ ],
+ "endpoints": [
+  [
+   "Fish Audio",
+   "fish-audio/drama-3",
+   "fish-audio",
+   "still served, no ZDR"
+  ],
+  [
+   "Fish Audio",
+   "fish-audio/s1",
+   "fish-audio",
+   "still served, no ZDR"
+  ],
+  [
+   "Fish Audio",
+   "fish-audio/s2-pro",
+   "fish-audio",
+   "still served, no ZDR"
+  ],
+  [
+   "Fish Audio",
+   "fish-audio/s2.1-pro",
+   "fish-audio",
+   "still served, no ZDR"
+  ],
+  [
+   "Fish Audio",
+   "fish-audio/s2.1-pro-free:free",
+   "fish-audio",
+   "still served, no ZDR"
+  ],
+  [
+   "Fish Audio",
+   "fish-audio/transcribe-1",
+   "fish-audio",
+   "still served, no ZDR"
+  ],
+  [
+   "Fish Audio",
+   "fish-audio/transcribe-1-pro",
+   "fish-audio",
+   "still served, no ZDR"
+  ],
+  [
+   "Moonshot AI",
+   "moonshotai/kimi-k2.6",
+   "moonshotai",
+   "still served, no ZDR"
+  ],
+  [
+   "Moonshot AI",
+   "moonshotai/kimi-k2.7-code",
+   "moonshotai",
+   "still served, no ZDR"
+  ],
+  [
+   "Moonshot AI",
+   "moonshotai/kimi-k2.7-code",
+   "moonshotai/highspeed",
+   "still served, no ZDR"
+  ],
+  [
+   "Moonshot AI",
+   "moonshotai/kimi-k3",
+   "moonshotai",
+   "still served, no ZDR"
+  ],
+  [
+   "Moonshot AI",
+   "moonshotai/kimi-k3.1-pro",
+   "moonshotai/highspeed",
+   "still served, no ZDR"
+  ],
+  [
+   "Moonshot AI",
+   "moonshotai/kimi-k3.1-pro",
+   "moonshotai/mxfp4",
+   "still served, no ZDR"
+  ],
+  [
+   "Novita",
+   "deepseek/deepseek-v4-flash-0731",
+   "novita/fp8",
+   "gone (model or endpoint retired)"
+  ],
+  [
+   "Novita",
+   "deepseek/deepseek-v4-pro",
+   "novita/fp8",
+   "gone (model or endpoint retired)"
+  ],
+  [
+   "Novita",
+   "deepseek/deepseek-v4-pro-0813",
+   "novita/fp8",
+   "gone (model or endpoint retired)"
+  ],
+  [
+   "Novita",
+   "deepseek/deepseek-v4.1-flash",
+   "novita/fp8",
+   "gone (model or endpoint retired)"
+  ],
+  [
+   "Novita",
+   "deepseek/deepseek-v4.1-flash-1017",
+   "novita/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "Novita",
+   "google/gemma-4-26b-a4b-it",
+   "novita/bf16",
+   "still served, no ZDR"
+  ],
+  [
+   "Novita",
+   "google/gemma-4-31b-it",
+   "novita/bf16",
+   "still served, no ZDR"
+  ],
+  [
+   "Novita",
+   "inclusionai/ling-3.0-flash",
+   "novita",
+   "gone (model or endpoint retired)"
+  ],
+  [
+   "Novita",
+   "inclusionai/ling-3.1-flash",
+   "novita",
+   "gone (model or endpoint retired)"
+  ],
+  [
+   "Novita",
+   "moonshotai/kimi-k2",
+   "novita/fp8",
+   "gone (model or endpoint retired)"
+  ],
+  [
+   "Novita",
+   "moonshotai/kimi-k2-0905",
+   "novita/fp8",
+   "gone (model or endpoint retired)"
+  ],
+  [
+   "Novita",
+   "moonshotai/kimi-k2-thinking",
+   "novita/bf16",
+   "gone (model or endpoint retired)"
+  ],
+  [
+   "Novita",
+   "moonshotai/kimi-k2.5",
+   "novita",
+   "gone (model or endpoint retired)"
+  ],
+  [
+   "Novita",
+   "moonshotai/kimi-k2.6",
+   "novita",
+   "gone (model or endpoint retired)"
+  ],
+  [
+   "Novita",
+   "moonshotai/kimi-k2.7-code",
+   "novita/int4",
+   "gone (model or endpoint retired)"
+  ],
+  [
+   "Novita",
+   "qwen/qwen3-vl-30b-a3b-instruct",
+   "novita/bf16",
+   "gone (model or endpoint retired)"
+  ],
+  [
+   "Novita",
+   "qwen/qwen3.5-122b-a10b",
+   "novita/bf16",
+   "gone (model or endpoint retired)"
+  ],
+  [
+   "Novita",
+   "qwen/qwen3.5-27b",
+   "novita/bf16",
+   "gone (model or endpoint retired)"
+  ],
+  [
+   "Novita",
+   "qwen/qwen3.5-397b-a17b",
+   "novita",
+   "gone (model or endpoint retired)"
+  ],
+  [
+   "Novita",
+   "qwen/qwen3.8-2.4t-a95b",
+   "novita",
+   "gone (model or endpoint retired)"
+  ],
+  [
+   "Novita",
+   "qwen/qwen3.8-27b",
+   "novita",
+   "gone (model or endpoint retired)"
+  ],
+  [
+   "Novita",
+   "stepfun/step-3.7-flash",
+   "novita/fp8",
+   "gone (model or endpoint retired)"
+  ],
+  [
+   "Novita",
+   "tencent/hy3",
+   "novita",
+   "gone (model or endpoint retired)"
+  ],
+  [
+   "Novita",
+   "tencent/hy4-preview",
+   "novita/fp8",
+   "gone (model or endpoint retired)"
+  ],
+  [
+   "Novita",
+   "z-ai/glm-4.5-air",
+   "novita/bf16",
+   "gone (model or endpoint retired)"
+  ],
+  [
+   "Novita",
+   "z-ai/glm-4.5v",
+   "novita/fp8",
+   "gone (model or endpoint retired)"
+  ],
+  [
+   "Novita",
+   "z-ai/glm-4.6",
+   "novita/bf16",
+   "still served, no ZDR"
+  ],
+  [
+   "Novita",
+   "z-ai/glm-4.6v",
+   "novita/bf16",
+   "gone (model or endpoint retired)"
+  ],
+  [
+   "Novita",
+   "z-ai/glm-4.7",
+   "novita/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "Novita",
+   "z-ai/glm-4.7-flash",
+   "novita/bf16",
+   "gone (model or endpoint retired)"
+  ],
+  [
+   "Novita",
+   "z-ai/glm-5",
+   "novita/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "Novita",
+   "z-ai/glm-5.1",
+   "novita/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "Novita",
+   "z-ai/glm-5.2",
+   "novita/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "Novita",
+   "z-ai/glm-5.3",
+   "novita/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "Novita",
+   "z-ai/glm-5.3-flash",
+   "novita/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "Seed",
+   "bytedance-seed/seed-2-1-turbo",
+   "seed/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "Seed",
+   "bytedance-seed/seed-2.0-lite",
+   "seed/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "Seed",
+   "bytedance-seed/seed-2.0-mini",
+   "seed/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "Seed",
+   "bytedance-seed/seed-audio-1-0",
+   "seed",
+   "still served, no ZDR"
+  ],
+  [
+   "Seed",
+   "bytedance-seed/seedream-4.5",
+   "seed",
+   "still served, no ZDR"
+  ],
+  [
+   "Seed",
+   "bytedance-seed/seedream-5-0-flash",
+   "seed",
+   "still served, no ZDR"
+  ],
+  [
+   "Seed",
+   "bytedance-seed/seedream-5-0-lite",
+   "seed",
+   "still served, no ZDR"
+  ],
+  [
+   "Seed",
+   "bytedance-seed/seedream-5-0-pro",
+   "seed",
+   "still served, no ZDR"
+  ],
+  [
+   "Seed",
+   "bytedance-seed/seedream-5-5",
+   "seed",
+   "still served, no ZDR"
+  ],
+  [
+   "SiliconFlow",
+   "deepseek/deepseek-chat-v3-0324",
+   "siliconflow/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "SiliconFlow",
+   "deepseek/deepseek-chat-v3.1",
+   "siliconflow/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "SiliconFlow",
+   "deepseek/deepseek-r1-0528",
+   "siliconflow/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "SiliconFlow",
+   "deepseek/deepseek-v3.1-terminus",
+   "siliconflow/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "SiliconFlow",
+   "deepseek/deepseek-v3.2",
+   "siliconflow/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "SiliconFlow",
+   "deepseek/deepseek-v3.2-exp",
+   "siliconflow/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "SiliconFlow",
+   "deepseek/deepseek-v4-flash",
+   "siliconflow/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "SiliconFlow",
+   "deepseek/deepseek-v4-flash-0731",
+   "siliconflow/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "SiliconFlow",
+   "deepseek/deepseek-v4-flash-vision-exp",
+   "siliconflow/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "SiliconFlow",
+   "deepseek/deepseek-v4-pro",
+   "siliconflow/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "SiliconFlow",
+   "deepseek/deepseek-v4-pro-0813",
+   "siliconflow/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "SiliconFlow",
+   "deepseek/deepseek-v4.1-flash",
+   "siliconflow/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "SiliconFlow",
+   "deepseek/deepseek-v4.1-flash-1017",
+   "siliconflow/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "SiliconFlow",
+   "google/gemma-4-26b-a4b-it",
+   "siliconflow/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "SiliconFlow",
+   "google/gemma-4-31b-it",
+   "siliconflow/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "SiliconFlow",
+   "jaredpalmer/kev-4b",
+   "siliconflow/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "SiliconFlow",
+   "moonshotai/kimi-k2.5",
+   "siliconflow/int4",
+   "still served, no ZDR"
+  ],
+  [
+   "SiliconFlow",
+   "moonshotai/kimi-k2.6",
+   "siliconflow/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "SiliconFlow",
+   "moonshotai/kimi-k2.7-code",
+   "siliconflow/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "SiliconFlow",
+   "openai/gpt-oss-120b",
+   "siliconflow/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "SiliconFlow",
+   "openai/gpt-oss-20b",
+   "siliconflow/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "SiliconFlow",
+   "qwen/qwen3-30b-a3b-instruct-2507",
+   "siliconflow/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "SiliconFlow",
+   "qwen/qwen3-32b",
+   "siliconflow/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "SiliconFlow",
+   "qwen/qwen3-coder-30b-a3b-instruct",
+   "siliconflow/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "SiliconFlow",
+   "qwen/qwen3-embedding-8b",
+   "siliconflow/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "SiliconFlow",
+   "qwen/qwen3-vl-30b-a3b-instruct",
+   "siliconflow/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "SiliconFlow",
+   "qwen/qwen3.5-122b-a10b",
+   "siliconflow/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "SiliconFlow",
+   "qwen/qwen3.5-27b",
+   "siliconflow/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "SiliconFlow",
+   "qwen/qwen3.5-35b-a3b",
+   "siliconflow/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "SiliconFlow",
+   "qwen/qwen3.5-9b",
+   "siliconflow/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "SiliconFlow",
+   "qwen/qwen3.6-27b",
+   "siliconflow/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "SiliconFlow",
+   "qwen/qwen3.6-35b-a3b",
+   "siliconflow/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "SiliconFlow",
+   "qwen/qwen3.8-2.4t-a95b",
+   "siliconflow/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "SiliconFlow",
+   "qwen/qwen3.8-27b",
+   "siliconflow/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "SiliconFlow",
+   "tencent/hy4-preview",
+   "siliconflow/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "SiliconFlow",
+   "z-ai/glm-4.5-air",
+   "siliconflow/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "SiliconFlow",
+   "z-ai/glm-5",
+   "siliconflow/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "SiliconFlow",
+   "z-ai/glm-5.1",
+   "siliconflow/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "SiliconFlow",
+   "z-ai/glm-5.2",
+   "siliconflow/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "SiliconFlow",
+   "z-ai/glm-5.3",
+   "siliconflow/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "SiliconFlow",
+   "z-ai/glm-5.3-flash",
+   "siliconflow/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "StepFun",
+   "deepseek/deepseek-v4.1-flash-1017",
+   "stepfun/fp8",
+   "gone (model or endpoint retired)"
+  ],
+  [
+   "StepFun",
+   "stepfun/step-3.7-flash",
+   "stepfun/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "StepFun",
+   "stepfun/step-5-preview",
+   "stepfun/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "Tencent",
+   "tencent/hy-image-v3.5-preview",
+   "tencent",
+   "still served, no ZDR"
+  ],
+  [
+   "Tencent",
+   "tencent/hy-mt2-1.8b",
+   "tencent/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "Tencent",
+   "tencent/hy-mt2-30b-a3b",
+   "tencent/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "Tencent",
+   "tencent/hy-mt2-7b",
+   "tencent/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "Tencent",
+   "tencent/hy-world-2.1-panorama",
+   "tencent",
+   "still served, no ZDR"
+  ],
+  [
+   "Tencent",
+   "tencent/hy3",
+   "tencent/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "Tencent",
+   "tencent/hy4",
+   "tencent/fp4",
+   "still served, no ZDR"
+  ],
+  [
+   "Tencent",
+   "tencent/hy4-flash",
+   "tencent/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "Tencent",
+   "tencent/hy4-preview",
+   "tencent/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "Z.AI",
+   "z-ai/glm-4.5",
+   "z-ai/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "Z.AI",
+   "z-ai/glm-4.5-air",
+   "z-ai/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "Z.AI",
+   "z-ai/glm-4.5v",
+   "z-ai/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "Z.AI",
+   "z-ai/glm-4.6",
+   "z-ai/fp4",
+   "still served, no ZDR"
+  ],
+  [
+   "Z.AI",
+   "z-ai/glm-4.6v",
+   "z-ai/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "Z.AI",
+   "z-ai/glm-4.7",
+   "z-ai/fp4",
+   "still served, no ZDR"
+  ],
+  [
+   "Z.AI",
+   "z-ai/glm-5",
+   "z-ai/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "Z.AI",
+   "z-ai/glm-5-turbo",
+   "z-ai",
+   "still served, no ZDR"
+  ],
+  [
+   "Z.AI",
+   "z-ai/glm-5.1",
+   "z-ai/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "Z.AI",
+   "z-ai/glm-5.2",
+   "z-ai/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "Z.AI",
+   "z-ai/glm-5.3",
+   "z-ai/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "Z.AI",
+   "z-ai/glm-5.3-flash",
+   "z-ai/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "Z.AI",
+   "z-ai/glm-5.3-flashx",
+   "z-ai/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "Z.AI",
+   "z-ai/glm-5.3-flashx-legal",
+   "z-ai/fp8",
+   "still served, no ZDR"
+  ],
+  [
+   "Z.AI",
+   "z-ai/glm-5v-turbo",
+   "z-ai/fp8",
+   "still served, no ZDR"
+  ]
+ ]
+}

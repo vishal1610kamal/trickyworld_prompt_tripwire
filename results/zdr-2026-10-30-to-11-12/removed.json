@@ -1,0 +1,1607 @@
+{
+ "old": "20261030093128",
+ "new": "20261112111734",
+ "summary": {
+  "old_count": 1089,
+  "new_count": 1081,
+  "removed": 122,
+  "providers": [
+   {
+    "provider": "Phala",
+    "removed": 20,
+    "lost_all": true,
+    "still served, no ZDR": 0,
+    "still served under another slug, no ZDR": 0,
+    "back on the ZDR list (new slug)": 0,
+    "gone (model or endpoint retired)": 20
+   },
+   {
+    "provider": "Novita",
+    "removed": 12,
+    "lost_all": false,
+    "still served, no ZDR": 0,
+    "still served under another slug, no ZDR": 0,
+    "back on the ZDR list (new slug)": 0,
+    "gone (model or endpoint retired)": 12
+   },
+   {
+    "provider": "Cohere",
+    "removed": 7,
+    "lost_all": false,
+    "still served, no ZDR": 0,
+    "still served under another slug, no ZDR": 0,
+    "back on the ZDR list (new slug)": 6,
+    "gone (model or endpoint retired)": 1
+   },
+   {
+    "provider": "Minimax",
+    "removed": 7,
+    "lost_all": true,
+    "still served, no ZDR": 0,
+    "still served under another slug, no ZDR": 0,
+    "back on the ZDR list (new slug)": 0,
+    "gone (model or endpoint retired)": 7
+   },
+   {
+    "provider": "ModelRun",
+    "removed": 6,
+    "lost_all": true,
+    "still served, no ZDR": 0,
+    "still served under another slug, no ZDR": 0,
+    "back on the ZDR list (new slug)": 5,
+    "gone (model or endpoint retired)": 1
+   },
+   {
+    "provider": "Relace",
+    "removed": 6,
+    "lost_all": false,
+    "still served, no ZDR": 0,
+    "still served under another slug, no ZDR": 0,
+    "back on the ZDR list (new slug)": 5,
+    "gone (model or endpoint retired)": 1
+   },
+   {
+    "provider": "DeepInfra",
+    "removed": 5,
+    "lost_all": false,
+    "still served, no ZDR": 0,
+    "still served under another slug, no ZDR": 0,
+    "back on the ZDR list (new slug)": 1,
+    "gone (model or endpoint retired)": 4
+   },
+   {
+    "provider": "Decart",
+    "removed": 4,
+    "lost_all": false,
+    "still served, no ZDR": 0,
+    "still served under another slug, no ZDR": 0,
+    "back on the ZDR list (new slug)": 0,
+    "gone (model or endpoint retired)": 4
+   },
+   {
+    "provider": "Fireworks",
+    "removed": 4,
+    "lost_all": false,
+    "still served, no ZDR": 0,
+    "still served under another slug, no ZDR": 0,
+    "back on the ZDR list (new slug)": 4,
+    "gone (model or endpoint retired)": 0
+   },
+   {
+    "provider": "Inception",
+    "removed": 4,
+    "lost_all": true,
+    "still served, no ZDR": 0,
+    "still served under another slug, no ZDR": 0,
+    "back on the ZDR list (new slug)": 0,
+    "gone (model or endpoint retired)": 4
+   },
+   {
+    "provider": "Io Net",
+    "removed": 4,
+    "lost_all": false,
+    "still served, no ZDR": 0,
+    "still served under another slug, no ZDR": 0,
+    "back on the ZDR list (new slug)": 0,
+    "gone (model or endpoint retired)": 4
+   },
+   {
+    "provider": "Mara",
+    "removed": 4,
+    "lost_all": true,
+    "still served, no ZDR": 0,
+    "still served under another slug, no ZDR": 0,
+    "back on the ZDR list (new slug)": 0,
+    "gone (model or endpoint retired)": 4
+   },
+   {
+    "provider": "Nebius",
+    "removed": 4,
+    "lost_all": false,
+    "still served, no ZDR": 0,
+    "still served under another slug, no ZDR": 0,
+    "back on the ZDR list (new slug)": 2,
+    "gone (model or endpoint retired)": 2
+   },
+   {
+    "provider": "AkashML",
+    "removed": 3,
+    "lost_all": false,
+    "still served, no ZDR": 0,
+    "still served under another slug, no ZDR": 0,
+    "back on the ZDR list (new slug)": 2,
+    "gone (model or endpoint retired)": 1
+   },
+   {
+    "provider": "Crusoe",
+    "removed": 3,
+    "lost_all": false,
+    "still served, no ZDR": 0,
+    "still served under another slug, no ZDR": 0,
+    "back on the ZDR list (new slug)": 0,
+    "gone (model or endpoint retired)": 3
+   },
+   {
+    "provider": "DigitalOcean",
+    "removed": 3,
+    "lost_all": false,
+    "still served, no ZDR": 0,
+    "still served under another slug, no ZDR": 0,
+    "back on the ZDR list (new slug)": 0,
+    "gone (model or endpoint retired)": 3
+   },
+   {
+    "provider": "Makora",
+    "removed": 3,
+    "lost_all": false,
+    "still served, no ZDR": 0,
+    "still served under another slug, no ZDR": 0,
+    "back on the ZDR list (new slug)": 1,
+    "gone (model or endpoint retired)": 2
+   },
+   {
+    "provider": "Seed",
+    "removed": 3,
+    "lost_all": false,
+    "still served, no ZDR": 0,
+    "still served under another slug, no ZDR": 0,
+    "back on the ZDR list (new slug)": 0,
+    "gone (model or endpoint retired)": 3
+   },
+   {
+    "provider": "Cloudflare",
+    "removed": 2,
+    "lost_all": false,
+    "still served, no ZDR": 0,
+    "still served under another slug, no ZDR": 0,
+    "back on the ZDR list (new slug)": 0,
+    "gone (model or endpoint retired)": 2
+   },
+   {
+    "provider": "CoreWeave",
+    "removed": 2,
+    "lost_all": false,
+    "still served, no ZDR": 0,
+    "still served under another slug, no ZDR": 0,
+    "back on the ZDR list (new slug)": 2,
+    "gone (model or endpoint retired)": 0
+   },
+   {
+    "provider": "DekaLLM",
+    "removed": 2,
+    "lost_all": false,
+    "still served, no ZDR": 0,
+    "still served under another slug, no ZDR": 0,
+    "back on the ZDR list (new slug)": 0,
+    "gone (model or endpoint retired)": 2
+   },
+   {
+    "provider": "Particle AI",
+    "removed": 2,
+    "lost_all": false,
+    "still served, no ZDR": 0,
+    "still served under another slug, no ZDR": 0,
+    "back on the ZDR list (new slug)": 2,
+    "gone (model or endpoint retired)": 0
+   },
+   {
+    "provider": "Sail Research",
+    "removed": 2,
+    "lost_all": false,
+    "still served, no ZDR": 0,
+    "still served under another slug, no ZDR": 0,
+    "back on the ZDR list (new slug)": 0,
+    "gone (model or endpoint retired)": 2
+   },
+   {
+    "provider": "SambaNova",
+    "removed": 2,
+    "lost_all": false,
+    "still served, no ZDR": 0,
+    "still served under another slug, no ZDR": 0,
+    "back on the ZDR list (new slug)": 0,
+    "gone (model or endpoint retired)": 2
+   },
+   {
+    "provider": "Together",
+    "removed": 2,
+    "lost_all": false,
+    "still served, no ZDR": 0,
+    "still served under another slug, no ZDR": 0,
+    "back on the ZDR list (new slug)": 0,
+    "gone (model or endpoint retired)": 2
+   },
+   {
+    "provider": "BaseTen",
+    "removed": 1,
+    "lost_all": false,
+    "still served, no ZDR": 0,
+    "still served under another slug, no ZDR": 0,
+    "back on the ZDR list (new slug)": 1,
+    "gone (model or endpoint retired)": 0
+   },
+   {
+    "provider": "Ionstream",
+    "removed": 1,
+    "lost_all": false,
+    "still served, no ZDR": 0,
+    "still served under another slug, no ZDR": 0,
+    "back on the ZDR list (new slug)": 0,
+    "gone (model or endpoint retired)": 1
+   },
+   {
+    "provider": "Morph",
+    "removed": 1,
+    "lost_all": false,
+    "still served, no ZDR": 0,
+    "still served under another slug, no ZDR": 0,
+    "back on the ZDR list (new slug)": 0,
+    "gone (model or endpoint retired)": 1
+   },
+   {
+    "provider": "ParetoAlpha",
+    "removed": 1,
+    "lost_all": true,
+    "still served, no ZDR": 0,
+    "still served under another slug, no ZDR": 0,
+    "back on the ZDR list (new slug)": 0,
+    "gone (model or endpoint retired)": 1
+   },
+   {
+    "provider": "SiliconFlow",
+    "removed": 1,
+    "lost_all": false,
+    "still served, no ZDR": 1,
+    "still served under another slug, no ZDR": 0,
+    "back on the ZDR list (new slug)": 0,
+    "gone (model or endpoint retired)": 0
+   },
+   {
+    "provider": "Tenstorrent",
+    "removed": 1,
+    "lost_all": false,
+    "still served, no ZDR": 0,
+    "still served under another slug, no ZDR": 0,
+    "back on the ZDR list (new slug)": 1,
+    "gone (model or endpoint retired)": 0
+   }
+  ],
+  "lost_all_providers": [
+   "Phala",
+   "Minimax",
+   "ModelRun",
+   "Inception",
+   "Mara",
+   "ParetoAlpha"
+  ],
+  "lost_all_endpoints": 42,
+  "lost_all_still_served": 0,
+  "lost_all_still_served_models": 0
+ },
+ "removed": [
+  {
+   "provider": "AkashML",
+   "model": "moonshotai/kimi-k3",
+   "tag": "akashml/fp4",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "AkashML",
+   "model": "openai/gpt-oss-120b",
+   "tag": "akashml/bf16",
+   "status": "back on the ZDR list (new slug)"
+  },
+  {
+   "provider": "AkashML",
+   "model": "z-ai/glm-5.3",
+   "tag": "akashml/fp8",
+   "status": "back on the ZDR list (new slug)"
+  },
+  {
+   "provider": "BaseTen",
+   "model": "deepseek/deepseek-v4.1-flash",
+   "tag": "baseten/fast",
+   "status": "back on the ZDR list (new slug)"
+  },
+  {
+   "provider": "Cloudflare",
+   "model": "deepseek/deepseek-v4-flash",
+   "tag": "cloudflare",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Cloudflare",
+   "model": "deepseek/deepseek-v4-pro",
+   "tag": "cloudflare",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Cohere",
+   "model": "cohere/command-a-plus",
+   "tag": "cohere",
+   "status": "back on the ZDR list (new slug)"
+  },
+  {
+   "provider": "Cohere",
+   "model": "deepseek/deepseek-v4-flash-0731",
+   "tag": "cohere",
+   "status": "back on the ZDR list (new slug)"
+  },
+  {
+   "provider": "Cohere",
+   "model": "deepseek/deepseek-v4.1-flash",
+   "tag": "cohere",
+   "status": "back on the ZDR list (new slug)"
+  },
+  {
+   "provider": "Cohere",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "tag": "cohere",
+   "status": "back on the ZDR list (new slug)"
+  },
+  {
+   "provider": "Cohere",
+   "model": "tencent/hy4-preview",
+   "tag": "cohere",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Cohere",
+   "model": "xiaomi/mimo-v2.6-flash",
+   "tag": "cohere",
+   "status": "back on the ZDR list (new slug)"
+  },
+  {
+   "provider": "Cohere",
+   "model": "z-ai/glm-5.3-flash",
+   "tag": "cohere",
+   "status": "back on the ZDR list (new slug)"
+  },
+  {
+   "provider": "CoreWeave",
+   "model": "reflection/beam-1.0-501b-a23b",
+   "tag": "coreweave/fp4",
+   "status": "back on the ZDR list (new slug)"
+  },
+  {
+   "provider": "CoreWeave",
+   "model": "z-ai/glm-5.3",
+   "tag": "coreweave/fp8",
+   "status": "back on the ZDR list (new slug)"
+  },
+  {
+   "provider": "Crusoe",
+   "model": "deepseek/deepseek-v4-flash",
+   "tag": "crusoe/fp8",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Crusoe",
+   "model": "deepseek/deepseek-v4-pro",
+   "tag": "crusoe/fp8",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Crusoe",
+   "model": "nvidia/nemotron-3-super-120b-a12b",
+   "tag": "crusoe/fp8",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Decart",
+   "model": "deepseek/deepseek-v4.1-flash",
+   "tag": "decart/fp4",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Decart",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "tag": "decart/fp4",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Decart",
+   "model": "moonshotai/kimi-k3",
+   "tag": "decart/mxfp4",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Decart",
+   "model": "z-ai/glm-5.2",
+   "tag": "decart/fast",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "DeepInfra",
+   "model": "inclusionai/ling-3.1-flash",
+   "tag": "deepinfra/fp4",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "DeepInfra",
+   "model": "meta-llama/llama-3.1-70b-instruct",
+   "tag": "deepinfra/turbo",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "DeepInfra",
+   "model": "nace-ai/drex-max",
+   "tag": "deepinfra",
+   "status": "back on the ZDR list (new slug)"
+  },
+  {
+   "provider": "DeepInfra",
+   "model": "nousresearch/hermes-3-llama-3.1-405b",
+   "tag": "deepinfra/fp8",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "DeepInfra",
+   "model": "nousresearch/hermes-3-llama-3.1-70b",
+   "tag": "deepinfra/fp8",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "DekaLLM",
+   "model": "deepseek/deepseek-v4-pro-0813",
+   "tag": "dekallm",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "DekaLLM",
+   "model": "z-ai/glm-5.3",
+   "tag": "dekallm",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "DigitalOcean",
+   "model": "deepseek/deepseek-v4-flash",
+   "tag": "digitalocean",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "DigitalOcean",
+   "model": "meta-llama/llama-4-maverick",
+   "tag": "digitalocean",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "DigitalOcean",
+   "model": "qwen/qwen3.5-397b-a17b",
+   "tag": "digitalocean",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Fireworks",
+   "model": "meta/muse-spark-open",
+   "tag": "fireworks",
+   "status": "back on the ZDR list (new slug)"
+  },
+  {
+   "provider": "Fireworks",
+   "model": "meta/muse-spark-open",
+   "tag": "fireworks/us",
+   "status": "back on the ZDR list (new slug)"
+  },
+  {
+   "provider": "Fireworks",
+   "model": "moonshotai/kimi-k3",
+   "tag": "fireworks/spot",
+   "status": "back on the ZDR list (new slug)"
+  },
+  {
+   "provider": "Fireworks",
+   "model": "z-ai/glm-5.3-flash",
+   "tag": "fireworks/us",
+   "status": "back on the ZDR list (new slug)"
+  },
+  {
+   "provider": "Inception",
+   "model": "inception/mercury-2",
+   "tag": "inception",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Inception",
+   "model": "inception/mercury-2.5",
+   "tag": "inception",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Inception",
+   "model": "inception/mercury-3",
+   "tag": "inception",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Inception",
+   "model": "inception/mercury-decide",
+   "tag": "inception",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Io Net",
+   "model": "google/gemma-4-31b-it",
+   "tag": "io-net",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Io Net",
+   "model": "nvidia/nemotron-3.5-lightning",
+   "tag": "io-net",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Io Net",
+   "model": "xiaomi/mimo-v2.6-flash",
+   "tag": "io-net/fp8",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Io Net",
+   "model": "z-ai/glm-5.3",
+   "tag": "io-net/fp8",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Ionstream",
+   "model": "deepseek/deepseek-v4-pro-0813",
+   "tag": "ionstream",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Makora",
+   "model": "cloudflare/clef-flash",
+   "tag": "makora/bf16",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Makora",
+   "model": "meta/muse-spark-open",
+   "tag": "makora/fp4",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Makora",
+   "model": "z-ai/glm-5.3-flash",
+   "tag": "makora",
+   "status": "back on the ZDR list (new slug)"
+  },
+  {
+   "provider": "Mara",
+   "model": "deepseek/deepseek-chat-v3.1",
+   "tag": "mara",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Mara",
+   "model": "deepseek/deepseek-v3.2",
+   "tag": "mara",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Mara",
+   "model": "minimax/minimax-m3",
+   "tag": "mara",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Mara",
+   "model": "openai/gpt-oss-120b",
+   "tag": "mara",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Minimax",
+   "model": "minimax/minimax-m2",
+   "tag": "minimax/fp8",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Minimax",
+   "model": "minimax/minimax-m2.1",
+   "tag": "minimax",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Minimax",
+   "model": "minimax/minimax-m2.1",
+   "tag": "minimax/highspeed",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Minimax",
+   "model": "minimax/minimax-m2.5",
+   "tag": "minimax",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Minimax",
+   "model": "minimax/minimax-m2.5",
+   "tag": "minimax/highspeed",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Minimax",
+   "model": "minimax/minimax-m2.7",
+   "tag": "minimax",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Minimax",
+   "model": "minimax/minimax-m2.7",
+   "tag": "minimax/highspeed",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "ModelRun",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "tag": "modelrun/fp4",
+   "status": "back on the ZDR list (new slug)"
+  },
+  {
+   "provider": "ModelRun",
+   "model": "google/gemma-4-31b-it",
+   "tag": "modelrun/fp4",
+   "status": "back on the ZDR list (new slug)"
+  },
+  {
+   "provider": "ModelRun",
+   "model": "minimax/minimax-m3",
+   "tag": "modelrun/fp8",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "ModelRun",
+   "model": "minimax/minimax-m3.1-flash",
+   "tag": "modelrun/fp4",
+   "status": "back on the ZDR list (new slug)"
+  },
+  {
+   "provider": "ModelRun",
+   "model": "qwen/qwen3.8-27b",
+   "tag": "modelrun/fp4",
+   "status": "back on the ZDR list (new slug)"
+  },
+  {
+   "provider": "ModelRun",
+   "model": "z-ai/glm-5.3",
+   "tag": "modelrun/fp4",
+   "status": "back on the ZDR list (new slug)"
+  },
+  {
+   "provider": "Morph",
+   "model": "moonshotai/kimi-k3",
+   "tag": "morph/fp8",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Nebius",
+   "model": "deepseek/deepseek-v4.1-flash",
+   "tag": "nebius/fp8",
+   "status": "back on the ZDR list (new slug)"
+  },
+  {
+   "provider": "Nebius",
+   "model": "moonshotai/kimi-k2.7-code",
+   "tag": "nebius/fp4",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Nebius",
+   "model": "qwen/qwen3-embedding-8b",
+   "tag": "nebius",
+   "status": "back on the ZDR list (new slug)"
+  },
+  {
+   "provider": "Nebius",
+   "model": "z-ai/glm-5.1",
+   "tag": "nebius/fp8",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Novita",
+   "model": "google/gemma-3-27b-it",
+   "tag": "novita/bf16",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Novita",
+   "model": "meta-llama/llama-3.1-8b-instruct",
+   "tag": "novita/fp8",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Novita",
+   "model": "meta-llama/llama-3.3-70b-instruct",
+   "tag": "novita/bf16",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Novita",
+   "model": "minimax/minimax-m1",
+   "tag": "novita/bf16",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Novita",
+   "model": "minimax/minimax-m2.5",
+   "tag": "novita/fp8",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Novita",
+   "model": "minimax/minimax-m2.7",
+   "tag": "novita/fp8",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Novita",
+   "model": "minimax/minimax-m3",
+   "tag": "novita/fp8",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Novita",
+   "model": "minimax/minimax-m3.1-flash",
+   "tag": "novita/fp16",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Novita",
+   "model": "nvidia/nemotron-3-nano-30b-a3b",
+   "tag": "novita/fp4",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Novita",
+   "model": "openai/gpt-oss-120b",
+   "tag": "novita/fp4",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Novita",
+   "model": "xiaomi/mimo-v2.6-flash",
+   "tag": "novita/fp8",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Novita",
+   "model": "xiaomi/mimo-v2.6-pro",
+   "tag": "novita/fp8",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "ParetoAlpha",
+   "model": "moonshotai/kimi-k3",
+   "tag": "pareto-alpha/us",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Particle AI",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "tag": "particle-ai",
+   "status": "back on the ZDR list (new slug)"
+  },
+  {
+   "provider": "Particle AI",
+   "model": "particle-ai/particle-1",
+   "tag": "particle-ai",
+   "status": "back on the ZDR list (new slug)"
+  },
+  {
+   "provider": "Phala",
+   "model": "deepseek/deepseek-v3.2",
+   "tag": "phala",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Phala",
+   "model": "deepseek/deepseek-v4-flash-0731",
+   "tag": "phala",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Phala",
+   "model": "deepseek/deepseek-v4-pro-0813",
+   "tag": "phala",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Phala",
+   "model": "deepseek/deepseek-v4.1-flash",
+   "tag": "phala",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Phala",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "tag": "phala",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Phala",
+   "model": "jaredpalmer/kev-4b",
+   "tag": "phala",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Phala",
+   "model": "moonshotai/kimi-k2.6",
+   "tag": "phala",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Phala",
+   "model": "moonshotai/kimi-k3",
+   "tag": "phala",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Phala",
+   "model": "openai/gpt-oss-120b",
+   "tag": "phala",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Phala",
+   "model": "qwen/qwen-2.5-7b-instruct",
+   "tag": "phala",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Phala",
+   "model": "qwen/qwen3.5-27b",
+   "tag": "phala",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Phala",
+   "model": "qwen/qwen3.5-397b-a17b",
+   "tag": "phala",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Phala",
+   "model": "qwen/qwen3.6-27b",
+   "tag": "phala",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Phala",
+   "model": "qwen/qwen3.6-35b-a3b",
+   "tag": "phala",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Phala",
+   "model": "qwen/qwen3.8-27b",
+   "tag": "phala",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Phala",
+   "model": "tencent/hy3",
+   "tag": "phala",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Phala",
+   "model": "xingchen-agi/xing4.0-29b-a4b:free",
+   "tag": "phala",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Phala",
+   "model": "z-ai/glm-5.1",
+   "tag": "phala",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Phala",
+   "model": "z-ai/glm-5.3",
+   "tag": "phala",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Phala",
+   "model": "z-ai/glm-5.3-flash",
+   "tag": "phala/nvfp4",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Relace",
+   "model": "deepseek/deepseek-v4.1-flash",
+   "tag": "relace",
+   "status": "back on the ZDR list (new slug)"
+  },
+  {
+   "provider": "Relace",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "tag": "relace",
+   "status": "back on the ZDR list (new slug)"
+  },
+  {
+   "provider": "Relace",
+   "model": "xiaomi/mimo-v2.6-flash",
+   "tag": "relace/mxfp4",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Relace",
+   "model": "z-ai/glm-5.2",
+   "tag": "relace",
+   "status": "back on the ZDR list (new slug)"
+  },
+  {
+   "provider": "Relace",
+   "model": "z-ai/glm-5.3",
+   "tag": "relace",
+   "status": "back on the ZDR list (new slug)"
+  },
+  {
+   "provider": "Relace",
+   "model": "z-ai/glm-5.3-flash",
+   "tag": "relace",
+   "status": "back on the ZDR list (new slug)"
+  },
+  {
+   "provider": "Sail Research",
+   "model": "deepseek/deepseek-v4.1-flash",
+   "tag": "sail-research/fp4",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Sail Research",
+   "model": "deepseek/deepseek-v4.1-flash",
+   "tag": "sail-research/fp4/us",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "SambaNova",
+   "model": "deepseek/deepseek-chat-v3.1",
+   "tag": "sambanova/fp8",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "SambaNova",
+   "model": "deepseek/deepseek-v3.2",
+   "tag": "sambanova",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Seed",
+   "model": "bytedance-seed/seed-1.6",
+   "tag": "seed/fp8",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Seed",
+   "model": "bytedance-seed/seed-1.6-flash",
+   "tag": "seed/fp8",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Seed",
+   "model": "bytedance-seed/seed-2.0-code",
+   "tag": "seed/fp8",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "SiliconFlow",
+   "model": "deepseek/deepseek-v4-flash-vision-exp",
+   "tag": "siliconflow/fp8",
+   "status": "still served, no ZDR"
+  },
+  {
+   "provider": "Tenstorrent",
+   "model": "qwen/qwen3.8-27b",
+   "tag": "tenstorrent/fp4",
+   "status": "back on the ZDR list (new slug)"
+  },
+  {
+   "provider": "Together",
+   "model": "minimax/minimax-m3",
+   "tag": "together",
+   "status": "gone (model or endpoint retired)"
+  },
+  {
+   "provider": "Together",
+   "model": "qwen/qwen3.8-2.4t-a95b",
+   "tag": "together",
+   "status": "gone (model or endpoint retired)"
+  }
+ ],
+ "added": [
+  [
+   "AkashML",
+   "moonshotai/kimi-k3.1-pro",
+   "akashml/fp4"
+  ],
+  [
+   "AkashML",
+   "openai/gpt-oss-120b",
+   "akashml/fp4"
+  ],
+  [
+   "AkashML",
+   "z-ai/glm-5.3",
+   "akashml/fp4"
+  ],
+  [
+   "Amazon Bedrock",
+   "cohere/rerank-v3.5",
+   "amazon-bedrock/eu-central-1"
+  ],
+  [
+   "Amazon Bedrock",
+   "cohere/rerank-v3.5",
+   "amazon-bedrock/us-east-1"
+  ],
+  [
+   "Amazon Bedrock",
+   "x-ai/grok-4.7",
+   "amazon-bedrock/global"
+  ],
+  [
+   "Ant Digital",
+   "inclusionai/ling-3.0-tiny",
+   "antdigital/fp8"
+  ],
+  [
+   "Azure",
+   "openai/gpt-6-luna-decisions",
+   "azure"
+  ],
+  [
+   "Azure",
+   "openai/gpt-6.1-terra",
+   "azure"
+  ],
+  [
+   "Azure",
+   "openai/gpt-6.1-terra",
+   "azure/us"
+  ],
+  [
+   "Azure",
+   "openai/gpt-6.1-terra-pro",
+   "azure"
+  ],
+  [
+   "Azure",
+   "openai/gpt-6.1-terra-pro",
+   "azure/us"
+  ],
+  [
+   "BaseTen",
+   "deepseek/deepseek-v4.1-flash-1017",
+   "baseten/fast"
+  ],
+  [
+   "Cohere",
+   "cohere/command-a-plus",
+   "cohere/fp8"
+  ],
+  [
+   "Cohere",
+   "deepseek/deepseek-v4-flash-0731",
+   "cohere/fp8"
+  ],
+  [
+   "Cohere",
+   "deepseek/deepseek-v4.1-flash",
+   "cohere/fp8"
+  ],
+  [
+   "Cohere",
+   "deepseek/deepseek-v4.1-flash-1017",
+   "cohere/fp8"
+  ],
+  [
+   "Cohere",
+   "xiaomi/mimo-v2.6-flash",
+   "cohere/fp8"
+  ],
+  [
+   "Cohere",
+   "z-ai/glm-5.3-flash",
+   "cohere/nvfp4"
+  ],
+  [
+   "CoreWeave",
+   "deepseek/deepseek-v4.1-flash-1017",
+   "coreweave/fp8"
+  ],
+  [
+   "CoreWeave",
+   "reflection/beam-1.0-501b-a23b",
+   "coreweave/nvfp4"
+  ],
+  [
+   "CoreWeave",
+   "z-ai/glm-5.3",
+   "coreweave/nvfp4"
+  ],
+  [
+   "Decart",
+   "moonshotai/kimi-k3.1-pro",
+   "decart/mxfp4"
+  ],
+  [
+   "DeepInfra",
+   "moonshotai/kimi-k3.1-pro",
+   "deepinfra/bf16"
+  ],
+  [
+   "DeepInfra",
+   "nace-ai/drex-max",
+   "deepinfra/us"
+  ],
+  [
+   "DeepInfra",
+   "nace-ai/drex-max-finance",
+   "deepinfra/us"
+  ],
+  [
+   "DekaLLM",
+   "deepseek/deepseek-v4.1-flash-1017",
+   "dekallm"
+  ],
+  [
+   "DekaLLM",
+   "z-ai/glm-5.3-flash",
+   "dekallm"
+  ],
+  [
+   "DigitalOcean",
+   "moonshotai/kimi-k3.1-pro",
+   "digitalocean"
+  ],
+  [
+   "Fireworks",
+   "moonshotai/kimi-k3.1-pro",
+   "fireworks"
+  ],
+  [
+   "Fireworks",
+   "nvidia/nemotron-3.5-lightning",
+   "fireworks"
+  ],
+  [
+   "Google",
+   "google/gemini-4-carbon",
+   "google-vertex/eu"
+  ],
+  [
+   "Google",
+   "google/gemini-4-carbon",
+   "google-vertex/global"
+  ],
+  [
+   "Google",
+   "google/gemini-4-carbon",
+   "google-vertex/global/priority"
+  ],
+  [
+   "Google",
+   "google/gemini-4-carbon",
+   "google-vertex/us"
+  ],
+  [
+   "Google",
+   "meta/muse-ember",
+   "google-vertex/global"
+  ],
+  [
+   "Google",
+   "meta/muse-spark-1.3",
+   "google-vertex/global"
+  ],
+  [
+   "Google",
+   "meta/muse-wonder",
+   "google-vertex/global"
+  ],
+  [
+   "InferenceNet",
+   "moonshotai/kimi-k3.1-pro",
+   "inference-net/fast"
+  ],
+  [
+   "InferenceNet",
+   "moonshotai/kimi-k3.1-pro",
+   "inference-net/mxfp4"
+  ],
+  [
+   "InferenceNet",
+   "moonshotai/kimi-k3.1-pro",
+   "inference-net/mxfp4/us"
+  ],
+  [
+   "InferenceNet",
+   "moonshotai/kimi-k3.1-pro",
+   "inference-net/us/fast"
+  ],
+  [
+   "Io Net",
+   "moonshotai/kimi-k3",
+   "io-net/fp4"
+  ],
+  [
+   "Io Net",
+   "openai/gpt-oss-120b",
+   "io-net/fp4"
+  ],
+  [
+   "Ionstream",
+   "deepseek/deepseek-v4.1-flash-1017",
+   "ionstream/flex"
+  ],
+  [
+   "Liquid",
+   "liquid/lfm-3-1.7b",
+   "liquid/fp8"
+  ],
+  [
+   "Makora",
+   "z-ai/glm-5.3-flash",
+   "makora/fp4"
+  ],
+  [
+   "Mistral",
+   "deepseek/deepseek-v4.1-flash-1017",
+   "mistral/fp8"
+  ],
+  [
+   "Mistral",
+   "mistralai/codestral-2508",
+   "mistral"
+  ],
+  [
+   "Mistral",
+   "mistralai/voxtral-mini-transcribe",
+   "mistral"
+  ],
+  [
+   "Mistral",
+   "z-ai/glm-5.3-flash",
+   "mistral"
+  ],
+  [
+   "Modal",
+   "google/gemma-4-31b-it",
+   "modal"
+  ],
+  [
+   "Modal",
+   "moonshotai/kimi-k3.1-pro",
+   "modal/mxfp4"
+  ],
+  [
+   "Morph",
+   "moonshotai/kimi-k3.1-pro",
+   "morph/fp8"
+  ],
+  [
+   "Morph",
+   "morph/reflex",
+   "morph/bf16"
+  ],
+  [
+   "Near AI",
+   "deepseek/deepseek-v4.1-flash-1017",
+   "near-ai"
+  ],
+  [
+   "Nebius",
+   "minimax/minimax-m3.1-flash",
+   "nebius/fp4"
+  ],
+  [
+   "Nebius",
+   "moonshotai/kimi-k3.1-pro",
+   "nebius/fp4"
+  ],
+  [
+   "Nebius",
+   "nvidia/nemotron-3.5-super-vl",
+   "nebius/bf16"
+  ],
+  [
+   "Nebius",
+   "qwen/qwen3-235b-a22b-2507",
+   "nebius/fp8"
+  ],
+  [
+   "Nebius",
+   "qwen/qwen3-embedding-8b",
+   "nebius/bf16"
+  ],
+  [
+   "Nebius",
+   "qwen/qwen3.8-27b",
+   "nebius/fp4"
+  ],
+  [
+   "NextBit",
+   "google/gemma-4-31b-it",
+   "nextbit/fp4"
+  ],
+  [
+   "Parasail",
+   "deepseek/deepseek-v4-pro-0813",
+   "parasail/fast"
+  ],
+  [
+   "Parasail",
+   "deepseek/deepseek-v4.1-flash",
+   "parasail/fast"
+  ],
+  [
+   "Parasail",
+   "minimax/minimax-m3",
+   "parasail/fast"
+  ],
+  [
+   "Parasail",
+   "moonshotai/kimi-k3",
+   "parasail/fast"
+  ],
+  [
+   "Parasail",
+   "moonshotai/kimi-k3.1-pro",
+   "parasail/fp4"
+  ],
+  [
+   "Parasail",
+   "openai/gpt-oss-120b",
+   "parasail/fast"
+  ],
+  [
+   "Parasail",
+   "z-ai/glm-5.3",
+   "parasail/fast"
+  ],
+  [
+   "Parasail",
+   "z-ai/glm-5.3-flash",
+   "parasail/fast"
+  ],
+  [
+   "Particle AI",
+   "deepseek/deepseek-v4.1-flash-1017",
+   "particle-ai/us"
+  ],
+  [
+   "Particle AI",
+   "deepseek/deepseek-v4.1-flash-1017",
+   "particle-ai/us/flex"
+  ],
+  [
+   "Particle AI",
+   "particle-ai/particle-1",
+   "particle-ai/us"
+  ],
+  [
+   "PrimaLabs",
+   "deepseek/deepseek-v4.1-flash-1017",
+   "primalabs"
+  ],
+  [
+   "PrimaLabs",
+   "moonshotai/kimi-k3.1-pro",
+   "primalabs/mxfp4"
+  ],
+  [
+   "PrimaLabs",
+   "xiaomi/mimo-v2.6-pro",
+   "primalabs/fp8"
+  ],
+  [
+   "PrimeIntellect",
+   "deepseek/deepseek-v4-flash-0731",
+   "primeintellect/fp4"
+  ],
+  [
+   "PrimeIntellect",
+   "google/gemma-4-31b-it",
+   "primeintellect/fp4"
+  ],
+  [
+   "PrimeIntellect",
+   "moondream/parakeet-ultra",
+   "primeintellect/bf16"
+  ],
+  [
+   "PrimeIntellect",
+   "nvidia/nemotron-3.5-super-vl",
+   "primeintellect/nvfp4"
+  ],
+  [
+   "PrimeIntellect",
+   "nvidia/nemotron-3.5-transcribe",
+   "primeintellect/bf16"
+  ],
+  [
+   "PrimeIntellect",
+   "nvidia/parakeet-tdt-0.6b-v3",
+   "primeintellect/bf16"
+  ],
+  [
+   "PrimeIntellect",
+   "openai/gpt-oss-120b",
+   "primeintellect/fp4"
+  ],
+  [
+   "PrimeIntellect",
+   "openai/gpt-oss-20b",
+   "primeintellect/fp4"
+  ],
+  [
+   "PrimeIntellect",
+   "openai/whisper-large-v3-turbo",
+   "primeintellect/bf16"
+  ],
+  [
+   "PrimeIntellect",
+   "qwen/qwen3-asr-0.6b",
+   "primeintellect/bf16"
+  ],
+  [
+   "PrimeIntellect",
+   "qwen/qwen3-asr-1.7b",
+   "primeintellect/bf16"
+  ],
+  [
+   "PrimeIntellect",
+   "qwen/qwen3-reranker-0.6b",
+   "primeintellect/bf16"
+  ],
+  [
+   "PrimeIntellect",
+   "qwen/qwen3-reranker-8b",
+   "primeintellect/bf16"
+  ],
+  [
+   "PrimeIntellect",
+   "qwen/qwen3.6-35b-a3b",
+   "primeintellect/fp8"
+  ],
+  [
+   "PrimeIntellect",
+   "qwen/qwen3.8-27b",
+   "primeintellect/fp8"
+  ],
+  [
+   "PrimeIntellect",
+   "ricursiveai/ripple-65b-preview",
+   "primeintellect/bf16"
+  ],
+  [
+   "Relace",
+   "deepseek/deepseek-v4.1-flash",
+   "relace/fp4"
+  ],
+  [
+   "Relace",
+   "deepseek/deepseek-v4.1-flash-1017",
+   "relace/fp4"
+  ],
+  [
+   "Relace",
+   "moonshotai/kimi-k3.1-pro",
+   "relace/fp4"
+  ],
+  [
+   "Relace",
+   "z-ai/glm-5.2",
+   "relace/fp4"
+  ],
+  [
+   "Relace",
+   "z-ai/glm-5.3",
+   "relace/fp4"
+  ],
+  [
+   "Relace",
+   "z-ai/glm-5.3-flash",
+   "relace/fp4"
+  ],
+  [
+   "River",
+   "deepseek/deepseek-v4.1-flash-1017",
+   "river"
+  ],
+  [
+   "River",
+   "z-ai/glm-5.3",
+   "river"
+  ],
+  [
+   "Sail Research",
+   "moonshotai/kimi-k3.1-pro",
+   "sail-research/fp4"
+  ],
+  [
+   "Sail Research",
+   "moonshotai/kimi-k3.1-pro",
+   "sail-research/fp4/us"
+  ],
+  [
+   "SambaNova",
+   "z-ai/glm-5.3",
+   "sambanova"
+  ],
+  [
+   "Speechify",
+   "speechify/simba-3.5",
+   "speechify"
+  ],
+  [
+   "Tencent",
+   "tencent/hy4",
+   "tencent/fp4"
+  ],
+  [
+   "Tenstorrent",
+   "qwen/qwen3.8-27b",
+   "tenstorrent/fp8"
+  ],
+  [
+   "Tenstorrent",
+   "xiaomi/mimo-v2.6-flash",
+   "tenstorrent/fp8"
+  ],
+  [
+   "Tenstorrent",
+   "z-ai/glm-5.3-flash",
+   "tenstorrent/fp8"
+  ],
+  [
+   "Together",
+   "moonshotai/kimi-k3.1-pro",
+   "together"
+  ],
+  [
+   "Together",
+   "ricursiveai/ripple-65b-preview",
+   "together"
+  ],
+  [
+   "Wafer",
+   "moonshotai/kimi-k3.1-pro",
+   "wafer/mxfp4"
+  ],
+  [
+   "Wafer",
+   "moonshotai/kimi-k3.1-pro",
+   "wafer/us"
+  ],
+  [
+   "Z.AI",
+   "z-ai/glm-5.3-flashx-legal",
+   "z-ai/fp8"
+  ]
+ ]
+}
